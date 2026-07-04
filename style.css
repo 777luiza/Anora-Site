@@ -1,0 +1,363 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden scroll;
+}
+
+header{
+    background-color: #B87463;
+    width: 100%;
+    height: 15vh;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.headerul{
+    padding: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.headerlist{
+    position: absolute;
+    left: 1180px;
+    top: 75px;
+    width: 450px;
+    height: 35px;
+}
+
+.headerlist2{
+    position: absolute;
+    right: 1500px;
+    top: 50px;
+    width: 450px;
+    height: 35px;
+}
+
+li{
+    display: inline-block;
+    padding: 20px;
+    z-index: 2;
+}
+
+a{
+    color: #40241A;
+    font-size: 20px;
+    font-family: "Afacad", sans-serif;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+
+.barrinha{
+    width: 100%;
+    height: 25px;
+    background-color:#3B2218;
+}
+
+.logo{
+    position: relative;
+    left: 785px;
+    top: 35px;
+    width: 220px;
+    height: 80px;
+}
+
+.logoimg{
+    width: 220px;
+    height: 80px;
+}
+
+.icon{
+    width: 40px;
+    height: 40px;
+}
+
+.iconl{
+    width: 50px;
+    height: 50px;
+    position: relative;
+    left: 1770px;
+    bottom: 100px;
+}
+
+.search{
+    position: relative;
+    right: 20px;
+}
+
+.literallyheader{
+    position: relative;
+    bottom: 20px;
+}
+
+
+main{
+    background-image: url(mainimg.png);
+    background-position: center;
+    background-size: 100%;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 85vh;
+}
+
+.maintext{
+    color: #f1e8d8;
+    font-size: 65px;
+    position: relative;
+    left: 400px;
+    top: 35px;
+    font-family: "Afacad", sans-serif;
+    font-weight: 700;
+    line-height: 50px;
+}
+
+.mainidesign{
+    background-color: #f1e8d8;
+    width: 380px;
+    height: 35px;
+    border: solid;
+    border-radius: 20px;
+    border-color: #f1e8d8;
+    position: relative;
+    left: 1235px;
+    bottom: 30px;
+
+}
+
+.maininput{
+    position: relative;
+    left: 8px;
+    bottom: 3px;
+    width: 370px;
+    height: 35px;
+    border: none;
+    border-color: #f1e8d8;
+    background-color: #f1e8d8;
+    border-radius: 20px;
+}
+
+.maininput:focus {
+    outline: none;
+}
+
+section {
+    width: 100%;
+    height: 115vh;
+    background-color: #AE6555;
+    color: #f1e8d8;
+    font-family: "Afacad", sans-serif;
+    font-size: 50px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.h1text{
+    color: #f1e8d8;
+    text-transform: none;
+    font-size: 50px;
+    padding: 20px;
+}
+
+.maingrid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 20px;
+    width: 450px;
+    height: 300px;
+    padding: 15px;
+}
+
+.lupediv{
+    position: relative;
+    left: 1570px;
+    bottom: 72px;
+    width: 50px;
+    height: 50px;
+    background-image: url(lupe.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.dmaingrid{
+    width: 350px;
+    height: 408px;
+    background-color: #40241A;
+    margin: 10px;
+    position: relative;
+    left: 180px;
+    border-radius: 35px;
+    display: flex;
+    justify-content: center;
+}
+
+.dmaingrid2{
+   width: 310px;
+   height: 365px;
+   background-color: #ffffff;
+   border-radius: 25px;
+   position: relative;
+   margin-top: 15px;
+}
+
+.productimg{
+    position: relative;
+    bottom: 8px;
+    left: 80px;
+    height: 200px;
+}
+
+.price{
+    height: 90px;
+    position: relative;
+    top: 20px;
+    font-size: 16px;
+    color: #000000;
+    line-height: 1;
+    text-transform: none;
+    text-align: left;
+    padding-left: 10px;
+}
+
+h1{
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+button{
+    position: relative;
+    top: 220px;
+    width: 310px;
+    height: 45px;
+    background-color: #40241A;
+    color: #f1e8d8;
+    font-family: "Afacad", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    border: none;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    cursor: pointer;          
+    transition: background-color 0.3s ease; 
+}
+
+button:hover {
+    background-color: #AE6555;
+    color: black;
+}
+
+.shopnow{
+    position: relative;
+    top: 20px;
+    width: 200px;
+    height: 45px;
+    background-color: #40241A;
+    color: #f1e8d8;
+    font-family: "Afacad", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;          
+    transition: background-color 0.3s ease; 
+}
+
+.section2{
+    height: 100vh;
+    background-color: #EFBEA4;
+    position: relative;
+}
+
+.section3{
+    height: 50vh;
+    background-color: #B87463;
+}
+
+.squaregrid{
+    width: 350px;
+    height: 350px;
+    background-image: url(ad2.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin: 10px;
+    position: relative;
+    left: 190px;
+    top: 90px;
+    border-radius: 35px;
+    display: flex;
+    justify-content: center;
+}
+
+.squaregrid2{
+    width: 350px;
+    height: 350px;
+    background-image: url(ad3.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin: 10px;
+    position: relative;
+    left: 180px;
+    top: 90px;
+    border-radius: 35px;
+    display: flex;
+    justify-content: center;
+}
+
+.squaregrid3{
+    width: 350px;
+    height: 350px;
+    background-image: url(ad4.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin: 10px;
+    position: relative;
+    left: 185px;
+    top: 90px;
+    border-radius: 35px;
+    display: flex;
+    justify-content: center;
+}
+
+.squaregrid4{
+    width: 350px;
+    height: 350px;
+    background-image: url(ad5.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin: 10px;
+    position: relative;
+    left: 180px;
+    top: 90px;
+    border-radius: 35px;
+    display: flex;
+    justify-content: center;
+}
+
+.txtsquare{
+    height: 90px;
+    position: relative;
+    top: 200px;
+    font-size: 16px;
+    color: #ffffff;
+    line-height: 1;
+    text-transform: none;
+    text-align: left;
+    padding-left: 10px;
+}
+
+footer{
+    background-color: #3B2218;
+    width: 100%;
+    height: 40vh;
+    position: relative;
+    top: 0px;
+}
